@@ -4,196 +4,107 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>千面书斋 - 隐私政策</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2096%2096%22%3E%0A%3Cstyle%3E%40media%28prefers-color-scheme%3Adark%29%7B.mark%7Bfill%3A%23E6E5F7%7D%7D%3C%2Fstyle%3E%3Cg%20class%3D%22mark%22%20fill%3D%22%23252541%22%3E%3Cpath%20d%3D%22M26%2014Q28%206%2038%206H82Q94%206%2094%2018V51Q94%2059%2087%2062V31Q87%2014%2070%2014Z%20M14%2027Q16%2019%2026%2019H70Q82%2019%2082%2031V64Q82%2072%2075%2075V44Q75%2027%2058%2027Z%22%2F%3E%0A%3Cmask%20id%3D%22wave%22%20maskUnits%3D%22userSpaceOnUse%22%20x%3D%220%22%20y%3D%220%22%20width%3D%2296%22%20height%3D%2296%22%3E%3Crect%20width%3D%2296%22%20height%3D%2296%22%20fill%3D%22white%22%2F%3E%3Cpath%20d%3D%22M16%2062C31%2041%2041%2080%2057%2059%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fmask%3E%0A%3Crect%20x%3D%222%22%20y%3D%2232%22%20width%3D%2268%22%20height%3D%2257%22%20rx%3D%2212%22%20mask%3D%22url%28%23wave%29%22%2F%3E%3C%2Fg%3E%0A%3C%2Fsvg%3E">
+  
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+     :root {
+      color-scheme: light dark;
+      --ink:#20202b; --muted:#5c5c70; --surface:#fff; --rule:#e3e3eb;
+      --accent:#6146df; --accent-soft:#f0edff; --radius:10px;
+      --body:"Microsoft YaHei UI","PingFang SC","Noto Sans SC",system-ui,sans-serif;
+      --title:"Noto Sans SC","Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;
+      --data:ui-monospace,Consolas,monospace;
     }
-    
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.8;
-      color: #333;
-      background: #f8f9fa;
-      padding: 40px 20px;
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --ink:#f5f4fd; --muted:#bcbbce; --surface:#202029; --rule:#393947;
+        --accent:#b4a5ff; --accent-soft:#343050;
+      }
     }
-    
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      background: #fff;
-      padding: 40px;
-      border-radius: 12px;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    @media print {
+      :root { color-scheme:light; --ink:#111; --surface:white; --muted:#333; --accent:#221862; }
+      h2 { break-after:avoid; }
+      aside,li { break-inside:avoid; }
     }
-    
-    h1 {
-      font-size: 28px;
-      color: #1a1a1a;
-      margin-bottom: 8px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    
-    .subtitle {
-      color: #666;
-      font-size: 14px;
-      margin-bottom: 32px;
-      padding-bottom: 20px;
-      border-bottom: 1px dashed #e1e5e9;
-    }
-    
-    h2 {
-      font-size: 18px;
-      color: #333;
-      margin: 28px 0 12px;
-      padding-left: 12px;
-      border-left: 3px solid #667eea;
-    }
-    
-    p {
-      margin-bottom: 12px;
-      color: #555;
-    }
-    
-    ul {
-      margin: 12px 0 12px 24px;
-      color: #555;
-    }
-    
-    li {
-      margin-bottom: 8px;
-    }
-    
-    .highlight {
-      background: #f0f4ff;
-      padding: 16px 20px;
-      border-radius: 8px;
-      margin: 20px 0;
-      border: 1px dashed #667eea;
-    }
-    
-    .highlight strong {
-      color: #667eea;
-    }
-    
-    .contact {
-      background: #f8f9fa;
-      padding: 20px;
-      border-radius: 8px;
-      margin-top: 24px;
-    }
-    
-    .contact p {
-      margin-bottom: 8px;
-    }
-    
-    .footer {
-      margin-top: 32px;
-      padding-top: 20px;
-      border-top: 1px dashed #e1e5e9;
-      text-align: center;
-      color: #999;
-      font-size: 13px;
-    }
-    
-    a {
-      color: #667eea;
-      text-decoration: none;
-    }
-    
-    a:hover {
-      text-decoration: underline;
+    * { box-sizing: border-box; }
+    body { width:min(776px, 100%); margin:auto; padding:0 28px; font:15px/1.9 var(--body); color:var(--ink); background:var(--surface); }
+    header { display:flex; align-items:center; gap:12px; min-height:96px; font:650 20px/1.4 var(--title); letter-spacing:.02em; }
+    header svg { width:36px; height:36px; }
+    main { padding:0 0 36px; background:var(--surface); }
+    .title { padding:14px 0 26px; border-bottom:1px solid var(--rule); }
+    h1, h2 { margin:0; font:700 34px/1.5 var(--title); letter-spacing:.01em; }
+    h2 { font-size:20px; margin:38px 0 10px; }
+    p { margin:8px 0; }
+    .date, footer { color:var(--muted); font-size:13px; }
+    .date { margin:6px 0 0; }
+    .intro { margin:24px 0 16px; }
+    aside { position:relative; padding:16px 20px; border-left:3px solid var(--accent); background:var(--accent-soft); border-radius:var(--radius); }
+    ul { padding-left:1.3em; margin:8px 0; }
+    li { margin-bottom:6px; }
+    li::marker { color:var(--accent); }
+    code { font:14px/1.6 var(--data); color:var(--accent); }
+    a { color:var(--accent); text-underline-offset:4px; overflow-wrap:anywhere; }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+    footer { padding:22px 0 32px; border-top:1px solid var(--rule); }
+    @media (max-width:560px) {
+      body { padding:0 20px; font-size:14px; }
+      header { min-height:70px; font-size:18px; gap:8px; }
+      header svg { width:28px; height:28px; }
+      main { padding:0 0 20px; }
+      h1 { font-size:23px; }
+      h2 { font-size:18px; margin-top:22px; }
+      .date { font-size:12px; }
+      aside { padding:12px 14px; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>
-      <span>📖</span>
-      千面书斋 隐私政策
-    </h1>
-    <p class="subtitle">MultiFaceReader Privacy Policy | 最后更新：2025年1月</p>
-    
-    <div class="highlight">
-      <strong>核心承诺：</strong>千面书斋尊重并保护您的隐私。本扩展不收集、不上传、不分享任何用户数据。您的所有阅读内容和设置均存储在本地设备上。
+  <header><svg aria-hidden="true" width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+<style>@media(prefers-color-scheme:dark){.mark{fill:#E6E5F7}}</style><g class="mark" fill="#252541"><path d="M26 14Q28 6 38 6H82Q94 6 94 18V51Q94 59 87 62V31Q87 14 70 14Z M14 27Q16 19 26 19H70Q82 19 82 31V64Q82 72 75 75V44Q75 27 58 27Z"/>
+<mask id="wave" maskUnits="userSpaceOnUse" x="0" y="0" width="96" height="96"><rect width="96" height="96" fill="white"/><path d="M16 62C31 41 41 80 57 59" fill="none" stroke="black" stroke-width="7" stroke-linecap="round"/></mask>
+<rect x="2" y="32" width="68" height="57" rx="12" mask="url(#wave)"/></g>
+</svg>千面书斋</header>
+  <main>
+    <div class="title">
+      <h1>隐私政策</h1>
+      <p class="date">最近更新于 <time datetime="2026-12-15">2026年12月15日</time></p>
     </div>
-    
-    <h2>1. 数据收集</h2>
-    <p>千面书斋 <strong>不收集</strong> 任何用户数据，包括但不限于：</p>
+
+    <p class="intro">千面书斋（MultiFaceReader）让您在网页中阅读自己导入的 TXT 文件。书籍和阅读记录保存在本机。扩展不会向开发者上传正文、浏览历史或阅读记录，不出售用户数据，也不含广告或追踪器。</p>
+
+    <aside aria-label="网页阅读提醒">
+      <strong>请只在您信任的网页上阅读。</strong>
+      为了计算每页能放多少字，书斋会把小说片段临时放入网页中排版。网页及其加载的第三方脚本可能读取、记录或传输这些文字，包括用于测量但未显示的部分。退出阅读会恢复网页原文，无法撤回网站已经读取的内容。
+    </aside>
+
+    <h2>本机保存哪些数据</h2>
+    <p>导入的 TXT 正文保存在浏览器的本地数据库中。扩展另行保存书架信息、章节目录、阅读位置、最近阅读时间、书签与备注、阅读统计和偏好设置，用于管理书籍、定位章节和在同一浏览器个人资料的不同标签页中续读。</p>
+    <p>在「偏好设置」的「伪装设置」中开启「暂停摸鱼值统计」后，书斋仍会记录阅读位置和最近阅读时间，方便下次继续。</p>
+
+    <h2>扩展如何使用网页和权限</h2>
     <ul>
-      <li>个人身份信息（姓名、邮箱、电话等）</li>
-      <li>浏览历史或访问的网站</li>
-      <li>您导入的书籍内容</li>
-      <li>阅读偏好和习惯</li>
-      <li>设备信息或位置数据</li>
+      <li><strong>网站访问权限</strong>让您在不同网站选择阅读区域。浏览器允许访问的网页加载时，扩展会载入阅读脚本，响应快捷键和选区操作。初始化时可能在该网站的本地存储中创建空数据库。开启阅读后，书斋识别页面文字区域，临时替换其中的文字，停止时恢复原文。</li>
+      <li><code>activeTab</code> 让书斋在您操作扩展时读取当前标签页的网址，判断页面是否支持阅读。</li>
+      <li><code>scripting</code> 用于在您启动阅读时，按需补充加载扩展自带的阅读脚本和样式。</li>
+      <li><code>storage</code> 用于在本机保存书架、阅读进度、书签、统计和偏好设置。</li>
     </ul>
-    
-    <h2>2. 数据存储</h2>
-    <p>本扩展使用以下本地存储技术：</p>
-    <ul>
-      <li><strong>IndexedDB：</strong>用于存储您导入的书籍内容和阅读进度</li>
-      <li><strong>Chrome Storage API：</strong>用于存储扩展设置和配置</li>
-    </ul>
-    <p>所有数据均存储在您的本地设备上，不会传输到任何外部服务器。</p>
-    
-    <h2>3. 网络通信</h2>
-    <p>千面书斋 <strong>不进行任何网络通信</strong>：</p>
-    <ul>
-      <li>不连接远程服务器</li>
-      <li>不发送统计或分析数据</li>
-      <li>不包含任何追踪代码</li>
-      <li>不加载远程脚本或资源</li>
-    </ul>
-    
-    <h2>4. 权限说明</h2>
-    <p>本扩展请求以下权限，仅用于实现核心功能：</p>
-    <ul>
-      <li><strong>storage：</strong>在本地存储书籍和设置</li>
-      <li><strong>activeTab：</strong>与当前标签页交互，实现阅读功能</li>
-      <li><strong>scripting：</strong>在网页中注入阅读内容</li>
-      <li><strong>所有网站访问权限：</strong>为了让您能在任意网页中使用阅读功能</li>
-    </ul>
-    
-    <h2>5. 第三方服务</h2>
-    <p>本扩展 <strong>不使用任何第三方服务</strong>，不包含广告、分析工具或追踪器。</p>
-    <p>扩展中提供的格式转换网站链接（如 Zamzar、CloudConvert 等）仅作为参考，点击后将在新标签页打开，其隐私政策由相应网站负责。</p>
-    
-    <h2>6. 数据安全</h2>
-    <p>由于所有数据均存储在本地，数据安全取决于您设备的安全性。建议：</p>
-    <ul>
-      <li>定期备份重要书籍（可使用扩展的导出功能）</li>
-      <li>保护您的设备免受未授权访问</li>
-    </ul>
-    
-    <h2>7. 用户权利</h2>
-    <p>您对自己的数据拥有完全控制权：</p>
-    <ul>
-      <li><strong>查看：</strong>通过扩展界面查看所有存储的书籍和设置</li>
-      <li><strong>导出：</strong>使用设置页面的"导出数据"功能备份所有数据</li>
-      <li><strong>删除：</strong>可随时删除单本书籍或使用"清空所有数据"功能</li>
-      <li><strong>卸载：</strong>卸载扩展将自动删除所有本地存储的数据</li>
-    </ul>
-    
-    <h2>8. 儿童隐私</h2>
-    <p>本扩展不针对 13 岁以下儿童设计，也不会有意收集儿童的个人信息。</p>
-    
-    <h2>9. 政策更新</h2>
-    <p>如本隐私政策有重大变更，我们将通过扩展更新说明或本页面通知您。建议定期查看本政策。</p>
-    
-    <h2>10. 联系方式</h2>
-    <div class="contact">
-      <p>如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
-      <p><strong>开发者：</strong>RootPen</p>
-      <p><strong>邮箱：</strong><a href="mailto:gangbigong@foxmail.com">gangbigong@foxmail.com</a></p>
-    </div>
-    
-    <div class="footer">
-      <p>千面书斋 MultiFaceReader &copy; 2024-2025 RootPen</p>
-      <p>本扩展遵循 Chrome Web Store 开发者计划政策</p>
-    </div>
-  </div>
+    <p>扩展在本机处理页面地址、文字和排版信息，不建立浏览历史档案，也不向开发者发送网页内容。</p>
+
+    <h2>备份和删除</h2>
+    <p>在「偏好设置」的「数据管理」中，您可以分别导出设置和书籍信息。<strong>书籍信息备份不含完整正文，请另存原始 TXT 文件。</strong>备份可能含有书签摘录、备注、进度和统计，请妥善保管。导入备份后，可通过「重新连接文件」恢复正文。</p>
+    <p>数据保留在本机，供您持续使用。从书架删除单本书后，相关书签、备注和累计统计可能仍会保留。您可以单独删除书签，或使用「清空所有数据」清除扩展记录并重置设置。如果本地数据库清理失败，正文可能仍有残留。</p>
+    <p>卸载扩展会移除扩展自己的本地存储。原始 TXT、导出的备份和网站自行保留的数据需另行管理。</p>
+
+    <h2>第三方网站和联系邮件</h2>
+    <p>只有在您点击相应链接时，浏览器才会打开格式转换网站或爱发电。扩展不会自动向这些服务发送书籍。若您自行上传文件、注册或付款，相关信息由对应网站依照其隐私政策处理。</p>
+    <p>如您通过电子邮件联系开发者，开发者会收到您的邮件地址和主动提供的内容，用于回复和排查问题。请避免附上私人书籍或其他敏感信息。</p>
+
+    <h2>儿童隐私与政策更新</h2>
+    <p>千面书斋不面向 13 岁以下儿童，也不会有意收集儿童的个人信息。政策发生重大变更时，我们会通过扩展更新说明或本页面告知您。</p>
+
+    <h2>联系开发者</h2>
+    <p>如有隐私问题，请联系 RootPen，邮箱为 <a href="mailto:gangbigong@foxmail.com">gangbigong@foxmail.com</a>。</p>
+  </main>
+  <footer>千面书斋 © RootPen</footer>
 </body>
 </html>
